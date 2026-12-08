@@ -1,0 +1,14 @@
+# Files the examples write
+*.webp
+*.png
+*.jpg
+*.mp4
+*.webm
+*.mp3
+
+# Never commit a key
+.env
+
+node_modules/
+__pycache__/
+.venv/

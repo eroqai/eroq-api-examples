@@ -1,0 +1,18 @@
+{
+  "name": "eroq-api-examples",
+  "private": true,
+  "description": "Examples for the eroq API (https://eroq.ai/docs) with Node's built-in fetch. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "images": "node images.mjs",
+    "videos": "node videos.mjs",
+    "chat": "node chat-stream.mjs",
+    "webhooks": "node webhooks.mjs",
+    "receiver": "node webhook-receiver.mjs",
+    "check": "node --check images.mjs && node --check videos.mjs && node --check chat-stream.mjs && node --check webhooks.mjs && node --check webhook-receiver.mjs"
+  }
+}
